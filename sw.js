@@ -1,5 +1,5 @@
 // Keeps the POS opening when the signal drops. Sales data is not handled here.
-const CACHE = "yumfit-pos-2";
+const CACHE = "yumfit-pos-3";
 const SHELL = ["./", "styles.css", "config.js", "app.js", "vendor/supabase.js", "fonts/montserrat.woff2",
   "manifest.webmanifest", "img/logo.webp", "img/logo-ink.webp", "img/qr.png", "img/mark.webp", "img/icon-192.png",
   "img/caesar-salad.webp", "img/chipotle-wrap.webp", "img/paneer-wrap.webp", "img/california-sourdough.webp",

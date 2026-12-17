@@ -548,7 +548,7 @@ function orderSheet(o) {
   <div class="body">
     ${o.status === "void" ? `<p class="warnline">Void${o.voided_by ? ` by ${esc(o.voided_by)}` : ""}. Not counted in sales.</p>` : ""}
     <div id="receipt"><img src="img/logo-ink.webp" alt="YumFit Kitchen" width="110" height="86">
-      <p><b>Order ${esc(o.number)}</b><br>${soldAt(o.created_at)}<br>Served by ${esc(o.staff_name)}</p>
+      <p><b>Order ${esc(o.number)}</b><br>${soldAt(o.created_at)}</p>
       <table><tbody>${o.order_items.map((i) => `<tr><td>${i.qty} × ${esc(i.name)}</td><td>${money(round2(i.qty * i.unit_price))}</td></tr>`).join("")}
       <tr class="sum"><td>Total</td><td>${money(o.total)}</td></tr>
       <tr><td>${PAY[o.payment_method]}</td><td>${money(o.tendered ?? o.total)}</td></tr>
